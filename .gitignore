@@ -1,0 +1,7 @@
+venv/
+LIDC-IDRI-slices/
+data/
+*.png
+*.csv
+*.h5
+__pycache__/

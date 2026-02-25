@@ -1,0 +1,28 @@
+# Core ML & Deep Learning
+tensorflow>=2.16.0
+tf-keras>=2.16.0          # Provides legacy tf.keras API compatibility on TF 2.16+
+
+# Scientific computing
+numpy>=1.23.0
+scipy>=1.10.0
+
+# Image processing
+Pillow>=9.5.0
+opencv-python>=4.7.0
+
+# Data handling
+pandas>=1.5.0
+scikit-learn>=1.2.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Streamlit web app
+streamlit>=1.28.0
+
+# PDF report generation
+fpdf2>=2.7.5
+
+# Utilities
+tqdm>=4.65.0
